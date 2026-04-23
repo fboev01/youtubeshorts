@@ -1,0 +1,25 @@
+# Video and audio files live on the asset drive, never here.
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.m4v
+*.mp3
+*.wav
+*.m4a
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# OS and editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+
+# Node (in case any tooling is ever added)
+node_modules/
